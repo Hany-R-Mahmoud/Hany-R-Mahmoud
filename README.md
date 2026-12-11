@@ -1,8 +1,5 @@
-<h1 align="center">Hany Mahmoud</h1>
-
 <p align="center">
-  AI agentic developer in Egypt. I plan, build and ship web apps, games and developer tools
-  with teams of AI coding agents, in Arabic and English.
+  <img src="public/header.svg" alt="Hany Mahmoud, AI agentic developer in Egypt. Web apps, games and developer tools in Arabic and English, planned, built and shipped with teams of AI coding agents." width="100%" />
 </p>
 
 <p align="center">
