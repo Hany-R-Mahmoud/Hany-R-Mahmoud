@@ -1,202 +1,137 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/header.svg" alt="Hany Mahmoud - AI product builder" width="100%" />
-</div>
+<h1 align="center">Hany Mahmoud</h1>
 
-<div align="center">
+<p align="center">
+  AI agentic developer in Egypt. I plan, build and ship web apps, games and developer tools
+  with teams of AI coding agents, in Arabic and English.
+</p>
 
-I build AI-native products across web, mobile, dashboards, agent UIs, and developer workflows.
-My work sits where raw AI capability becomes a product people can understand, trust, and use.
+<p align="center">
+  <a href="https://dev2stage.vercel.app/en/"><b>Dev Stage</b></a> ·
+  <a href="https://dev2stage.vercel.app/ar/">العربية</a> ·
+  <a href="https://linkedin.com/in/hany-r-mahmoud">LinkedIn</a> ·
+  <a href="mailto:hany.r.mahmoud@gmail.com">Email</a>
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://dev2stage.vercel.app/en/">
+    <img src="public/dev-stage-showroom.webp" alt="Dev Stage showing Harness Atlas, with the previous and next project covers above and below it" width="760" />
+  </a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hany-r-mahmoud)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hany.r.mahmoud@gmail.com)
-[![Vercel](https://img.shields.io/badge/Production_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](#selected-work)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hany-R-Mahmoud&style=for-the-badge&color=22d3ee)](https://github.com/Hany-R-Mahmoud)
+<p align="center">
+  <b>Dev Stage</b> is my project showroom: games, tools and everyday apps in one place.<br/>
+  More than 150 projects, each with a short case study in Arabic and English.<br/>
+  <a href="https://dev2stage.vercel.app/en/"><b>Open the showroom</b></a>
+</p>
 
-</div>
-
----
-
-## Selected Work
+## Selected work
 
 <table>
-<tr>
-<td width="55%" valign="top">
-<img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/previews/etamini.png" width="100%" alt="Etamini website preview" />
-</td>
-<td width="45%" valign="top">
-
-### 01. Etamini
-
-An Arabic educational app for mothers and families. It gives sourced, calm guidance around newborn care, postpartum recovery, breastfeeding, vaccinations, child milestones, common myths, and signs that need medical attention.
-
-**Role:** Arabic health-content UX, RTL interface, product implementation<br/>
-**Surface:** production Arabic web app
-
-[![Live Site](https://img.shields.io/badge/Live_Site-34d399?style=for-the-badge&logo=vercel&logoColor=08111f)](https://etamini.vercel.app)
-[![Private Repo](https://img.shields.io/badge/Private_Repo-Live_only-0f172a?style=for-the-badge&logo=github&logoColor=9fb4c9)](https://etamini.vercel.app)
-
-</td>
-</tr>
+  <tr>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/projects/emojie-crack"><img src="public/work/emojie-crack.webp" alt="Emojie-Crack landing page in Arabic" width="100%" /></a>
+    </td>
+    <td width="45%">
+      <sub>Games &amp; interactive stories</sub>
+      <h3>Emojie-Crack</h3>
+      <p>An Arabic emoji puzzle game built on Egyptian proverbs, films, food and trends. Read the emoji clue and guess the phrase.</p>
+      <p><a href="https://emojie-crack.vercel.app/">Play</a> · <a href="https://dev2stage.vercel.app/en/projects/emojie-crack">Case study</a></p>
+    </td>
+  </tr>
 </table>
 
 <table>
-<tr>
-<td width="45%" valign="top">
-
-### 02. Yahya
-
-An Arabic cancer awareness and medical-navigation platform for Egypt. Yahya helps people understand symptoms, screening paths, trusted information, local resources, and the next practical step in the care journey.
-
-**Role:** health-navigation UX, Arabic product language, frontend implementation<br/>
-**Surface:** production Arabic web app
-
-[![Live Site](https://img.shields.io/badge/Live_Site-fb7185?style=for-the-badge&logo=vercel&logoColor=120a1f)](https://yah-ya.vercel.app)
-[![Private Repo](https://img.shields.io/badge/Private_Repo-Live_only-0f172a?style=for-the-badge&logo=github&logoColor=9fb4c9)](https://yah-ya.vercel.app)
-
-</td>
-<td width="55%" valign="top">
-<img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/previews/yahya.png" width="100%" alt="Yahya website preview" />
-</td>
-</tr>
+  <tr>
+    <td width="45%">
+      <sub>Development &amp; AI tools</sub>
+      <h3>Harness Atlas</h3>
+      <p>An interactive map of the tools, memory, permissions and other parts that make an AI agent work, with a catalog of reviewed tools.</p>
+      <p><a href="https://harnessatlas.vercel.app/">Live site</a> · <a href="https://dev2stage.vercel.app/en/projects/harness-atlas">Case study</a></p>
+    </td>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/projects/harness-atlas"><img src="public/work/harness-atlas.webp" alt="Harness Atlas landing page" width="100%" /></a>
+    </td>
+  </tr>
 </table>
 
 <table>
-<tr>
-<td width="55%" valign="top">
-<img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/previews/specflow-ai.png" width="100%" alt="SpecFlow AI website preview" />
-</td>
-<td width="45%" valign="top">
-
-### 03. SpecFlow AI
-
-A specification-first workflow for AI-assisted software delivery. It moves from intent to specs, tasks, handovers, and execution so agent work stays organized instead of drifting across chats.
-
-**Role:** workflow design, product system, implementation structure<br/>
-**Surface:** public repo and production web app
-
-[![Live Site](https://img.shields.io/badge/Live_Site-22d3ee?style=for-the-badge&logo=vercel&logoColor=06111f)](https://spec-flow-ai.vercel.app)
-[![Public Repo](https://img.shields.io/badge/Public_Repo-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Hany-R-Mahmoud/spec-flow)
-
-</td>
-</tr>
+  <tr>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/projects/skills-agency"><img src="public/work/skills-agency.webp" alt="Skills Agency home page" width="100%" /></a>
+    </td>
+    <td width="45%">
+      <sub>Development &amp; AI tools</sub>
+      <h3>Skills Agency</h3>
+      <p>A public directory of AI agent capabilities. Browse departments and specialist profiles to see what each one covers.</p>
+      <p><a href="https://skills-agency.vercel.app/">Live site</a> · <a href="https://dev2stage.vercel.app/en/projects/skills-agency">Case study</a> · <a href="https://github.com/Hany-R-Mahmoud/skills-agency">Code</a></p>
+    </td>
+  </tr>
 </table>
 
 <table>
-<tr>
-<td width="45%" valign="top">
-
-### 04. Skills Agency
-
-An AI-native workspace around reusable skills, agent teams, and a distinct product language. It is the project where product architecture, visual identity, and agent orchestration come together most directly.
-
-**Role:** product design, frontend systems, agent workflow UX<br/>
-**Surface:** public repo and production web app
-
-[![Live Site](https://img.shields.io/badge/Live_Site-f59e0b?style=for-the-badge&logo=vercel&logoColor=08111f)](https://skills-agency.vercel.app)
-[![Public Repo](https://img.shields.io/badge/Public_Repo-0f172a?style=for-the-badge&logo=github&logoColor=f59e0b)](https://github.com/Hany-R-Mahmoud/skills-agency)
-
-</td>
-<td width="55%" valign="top">
-<img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/previews/skills-agency.png" width="100%" alt="Skills Agency website preview" />
-</td>
-</tr>
+  <tr>
+    <td width="45%">
+      <sub>Home &amp; everyday life</sub>
+      <h3>Yalla Nakol</h3>
+      <p>Group food orders for friends and teams: vote on a restaurant, collect each person's order and see how the bill is split.</p>
+      <p><a href="https://yalla-nakoll.vercel.app/">Live site</a> · <a href="https://dev2stage.vercel.app/en/projects/yalla-nakol">Case study</a></p>
+    </td>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/projects/yalla-nakol"><img src="public/work/yalla-nakol.webp" alt="Yalla Nakol landing page in Arabic" width="100%" /></a>
+    </td>
+  </tr>
 </table>
 
 <table>
-<tr>
-<td width="55%" valign="top">
-<img src="https://raw.githubusercontent.com/Hany-R-Mahmoud/Hany-R-Mahmoud/main/public/previews/token-tracker.png" width="100%" alt="Token Tracker website preview" />
-</td>
-<td width="45%" valign="top">
-
-### 05. Token Tracker
-
-An AI operations dashboard for teams running coding agents. It tracks token usage, provider health, session quality, waste signals, and the practical cost of agent-assisted work.
-
-**Role:** SaaS UX, dashboard architecture, Session Intelligence<br/>
-**Surface:** public repo and production web app
-
-[![Live Site](https://img.shields.io/badge/Live_Site-8b5cf6?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://token-tracker-dashboard.vercel.app)
-[![Dashboard Repo](https://img.shields.io/badge/Dashboard_Repo-0f172a?style=for-the-badge&logo=github&logoColor=8b5cf6)](https://github.com/Hany-R-Mahmoud/token-tracker-dashboard)
-[![Core Repo](https://img.shields.io/badge/Core_Repo-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/Hany-R-Mahmoud/token-tracker)
-
-</td>
-</tr>
+  <tr>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/projects/etlaq"><img src="public/work/etlaq.webp" alt="Etlaq landing page" width="100%" /></a>
+    </td>
+    <td width="45%">
+      <sub>Fintech</sub>
+      <h3>Etlaq</h3>
+      <p>A workspace for launching payment card programmes: the launch plan, business case, card design, test evidence and health after launch. It runs on demo data.</p>
+      <p><a href="https://etlaq.vercel.app/">Live site</a> · <a href="https://dev2stage.vercel.app/en/projects/etlaq">Case study</a></p>
+    </td>
+  </tr>
 </table>
-
----
-
-## What I Am Building Toward
 
 <table>
-<tr>
-<td valign="top" width="33%">
-
-### Product Layer
-
-I turn AI capability into product interfaces: dashboards, workflows, mobile surfaces, and agent UIs with enough structure to be used repeatedly.
-
-</td>
-<td valign="top" width="33%">
-
-### Agent Teams
-
-I work as a solo developer amplified by AI agents, with a focus on specs, handovers, review loops, reusable skills, and visible execution quality.
-
-</td>
-<td valign="top" width="33%">
-
-### Arabic AI Education
-
-I publish Arabic-language AI tooling content for Egyptian developers, especially around Claude, Codex, Cursor, and practical agent workflows.
-
-</td>
-</tr>
+  <tr>
+    <td width="45%">
+      <sub>Project showroom</sub>
+      <h3>Dev Stage</h3>
+      <p>The showroom itself. A wheel of project covers opens into a list you scroll through, and every project has its own case study page.</p>
+      <p><a href="https://dev2stage.vercel.app/en/">Live site</a> · <a href="https://github.com/Hany-R-Mahmoud/dev-stage">Code</a></p>
+    </td>
+    <td width="55%">
+      <a href="https://dev2stage.vercel.app/en/"><img src="public/work/dev-stage.webp" alt="The Dev Stage wheel of project covers around the title Works '26" width="100%" /></a>
+    </td>
+  </tr>
 </table>
 
----
+<p align="center">
+  <a href="https://dev2stage.vercel.app/en/">See the rest on Dev Stage</a>
+</p>
+
+## More public code
+
+- [al-rawi](https://github.com/Hany-R-Mahmoud/al-rawi): a bilingual RSS reader that keeps subscriptions and preferences in the browser.
+- [wajba](https://github.com/Hany-R-Mahmoud/wajba): a meal planner for Egyptian and MENA kitchens, with weekly plans, pantry matching and a grocery list.
+- [fihrist](https://github.com/Hany-R-Mahmoud/fihrist): a bookmark library that sorts links into shelves and checks which saved pages still work.
+- [masar-ci](https://github.com/Hany-R-Mahmoud/masar-ci): a visual workbench for writing GitHub Actions, Docker and Kubernetes files and reviewing Terraform plans.
 
 ## Stack
 
-<div align="center">
+React, TypeScript, Next.js, TanStack Start, Vite, Tailwind, Supabase, Capacitor, React Native with Expo.
 
-[![My Skills](https://skillicons.dev/icons?i=ts,react,nextjs,expo,tailwind,supabase,docker,vercel,vite,git&theme=dark)](https://skillicons.dev)
+## Open to
 
-</div>
+- Product work where frontend quality matters: dashboards, agent UIs and workflow tools.
+- Arabic-first products, and teams that build with AI.
+- Mobile apps with React Native and Expo.
 
-<br/>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hany-R-Mahmoud&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&title_color=22d3ee&icon_color=f59e0b&text_color=e6f4ff&bg_color=08111f" alt="Hany Mahmoud GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hany-R-Mahmoud&theme=tokyonight&hide_border=true&layout=compact&title_color=22d3ee&text_color=e6f4ff&bg_color=08111f" alt="Hany Mahmoud top languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hany-R-Mahmoud&bg_color=08111f&color=e6f4ff&line=22d3ee&point=f59e0b&area=true&hide_border=true" width="100%" alt="Hany Mahmoud GitHub activity graph" />
-</div>
-
----
-
-## Open To
-
-- AI product collaborations where frontend quality matters
-- dashboards, agent UIs, and workflow tools
-- React Native and Expo product surfaces
-- Arabic-speaking teams building with AI
-- projects that need design taste, product structure, and execution speed together
-
-<br/>
-
-<div align="center">
-
-**I build in public, learn visibly, and keep making each project more intentional than the last.**
-
-<br/>
-
-[![Get in touch](https://img.shields.io/badge/Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hany.r.mahmoud@gmail.com)
-
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/hany-r-mahmoud">LinkedIn</a> ·
+  <a href="mailto:hany.r.mahmoud@gmail.com">hany.r.mahmoud@gmail.com</a>
+</p>
